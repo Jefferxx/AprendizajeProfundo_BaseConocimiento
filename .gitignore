@@ -1,0 +1,31 @@
+# Dataset de imágenes (demasiado pesado para git)
+dataset/
+*.zip
+
+# Archivos de generación local (no relevantes para el evaluador)
+generate_notebook.py
+edit_informe.py
+
+# Informe Word (se entrega en PDF, no en git)
+*.docx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Modelos guardados (archivos pesados)
+*.keras
+*.h5
+*.pb
+
+# Variables de entorno
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
